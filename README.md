@@ -7,6 +7,7 @@ A curated, privacy-first ecosystem of **110+ fast, client-side web tools, PDF ut
 ## 🌐 Official Platform Links
 - **Main Platform Hub:** [https://maketemplai.com](https://maketemplai.com) *(MakeTemplAI Ecosystem Overview & Hub)*
 - **All 110+ Tools Directory:** [https://tools.maketemplai.com](https://tools.maketemplai.com) *(Instant Access, Zero Signups, 100% Client-Side)*
+- **Free ATS Resume & CV Builder:** https://maketemplai.com/resume/ *(Zero Watermark, No Signup, Import Old PDF/DOCX & Job Match %)*
 
 ---
 
